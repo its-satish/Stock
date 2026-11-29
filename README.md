@@ -1,14 +1,21 @@
+![OrderBlock Banner](docs/assets/banner.jpg)
+
 # OrderBlock — Live Order Blocks & Liquidity for Indian F&O
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?logo=prisma&logoColor=white)
 ![Market](https://img.shields.io/badge/NSE_F%26O-220_Symbols-2ea44f)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 A self-contained Next.js 16 terminal that surfaces Smart Money Concepts (SMC)
 intelligence for the 220-symbol NSE F&O universe: order blocks, fair value
 gaps, liquidity pools, volume profiles, classic pivot levels, session VWAP and
 OI build-up classification — in a dark terminal aesthetic.
+
+## Trading Terminal
+
+![OrderBlock Trading Terminal](docs/assets/ui_screenshot.png)
 
 ## System Flow
 
